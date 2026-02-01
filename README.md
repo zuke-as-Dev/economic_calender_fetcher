@@ -29,6 +29,16 @@ python economic_data_fetcher.py
 
 # explicit currencies
 python economic_data_fetcher.py -c USD,INR,GBP,JPY
+
+# enable debug output to see response headers on 403 (helps diagnose server/IP blocks)
+python economic_data_fetcher.py -d
+
+# use Playwright renderer if the site blocks direct requests
+# Requires `playwright` and browser binaries
+# install:
+#   pip install playwright
+#   python -m playwright install
+python economic_data_fetcher.py --playwright
 ```
 
 Notes
